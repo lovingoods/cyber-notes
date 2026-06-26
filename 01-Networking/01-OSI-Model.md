@@ -157,6 +157,7 @@ Q: DNS belongs to which layer?
 A:
 Application Layer
 
+```text
 +-------------------------+
 | 7 Application           |
 +-------------------------+
@@ -172,6 +173,7 @@ Application Layer
 +-------------------------+
 | 1 Physical              |
 +-------------------------+
+```
 ## My Understanding
 
 Before studying networking, I thought data simply "went through the Internet."
